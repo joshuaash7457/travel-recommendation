@@ -14,6 +14,21 @@
           "description": "Known for classic temples, traditional gardens and spring cherry blossoms."
         }
       ]
+    },
+    {
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "australia-sydney.svg",
+          "description": "A harbour city known for its Opera House and coastal walks."
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "australia-melbourne.svg",
+          "description": "A city known for laneway cafes, street art and the Yarra River."
+        }
+      ]
     }
   ],
   "temples": [
