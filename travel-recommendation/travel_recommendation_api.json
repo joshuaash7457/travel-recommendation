@@ -1,0 +1,43 @@
+{
+  "countries": [
+    {
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "japan-tokyo.svg",
+          "description": "A busy capital that mixes neon-lit streets with historic shrines and great food."
+        },
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "japan-kyoto.svg",
+          "description": "Known for classic temples, traditional gardens and spring cherry blossoms."
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "temple-angkor-wat.svg",
+      "description": "A vast temple complex and one of Southeast Asia's best-known landmarks."
+    },
+    {
+      "name": "Borobudur, Indonesia",
+      "imageUrl": "temple-borobudur.svg",
+      "description": "A large Buddhist temple in Central Java, built in stacked terraces topped with stupas."
+    }
+  ],
+  "beaches": [
+    {
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "beach-bora-bora.svg",
+      "description": "Turquoise lagoons, coral reefs and views of Mount Otemanu."
+    },
+    {
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "beach-copacabana.svg",
+      "description": "A famous curve of sand in Rio de Janeiro with a lively promenade."
+    }
+  ]
+}

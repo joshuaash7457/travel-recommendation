@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | TravelBloom</title>
+  <link rel="stylesheet" href="travel_recommendation.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">TravelBloom</a>
+    <nav><a href="index.html" class="active" aria-current="page">Home</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a></nav>
+    <form id="searchForm" role="search">
+      <input type="search" id="searchInput" placeholder="Try beach, temple or country" aria-label="Search destinations">
+      <button type="submit">Search</button>
+      <button type="button" id="resetBtn" class="secondary">Reset</button>
+    </form>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Explore dream destinations</h1>
+      <p>Welcome to TravelBloom. Whether you want a quiet beach, an ancient temple or a new country to discover, search above and we will suggest places worth the trip.</p>
+      <a class="button" href="contact.html">Book Now</a>
+    </section>
+    <section id="results" aria-live="polite"></section>
+  </main>
+  <footer>&copy; 2026 TravelBloom</footer>
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
